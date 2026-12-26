@@ -5,7 +5,7 @@ A Machine Learning and Deep Learning based web application designed to detect ph
 ## Web Application Preview
 
 ### Home Page
-![Webpage Screenshot](home%20new.png)
+![Webpage Screenshot](home.png)
 
 ### Phishing Detection Result
 ![Phishing Detection Result](phishing.png)

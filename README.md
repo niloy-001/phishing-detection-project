@@ -5,15 +5,15 @@ A Machine Learning and Deep Learning based web application designed to detect ph
 ## Web Application Preview
 
 ### Home Page
-![Webpage Screenshot](webpage%20screenshort.png)
+![Webpage Screenshot](home%20new.png)
 
 ### Phishing Detection Result
 ![Phishing Detection Result](phishing.png)
 
 ## Models Used
-* **Logistic Regression**
-* **Naive Bayes**
-* **1D-CNN (Convolutional Neural Network)**
+- **Logistic Regression**
+- **Naive Bayes**
+- **1D-CNN (Convolutional Neural Network)**
 
 ## Model Performance Summary
 
@@ -35,8 +35,8 @@ A Machine Learning and Deep Learning based web application designed to detect ph
 ![1D-CNN Confusion Matrix](cnn_cm.png)
 
 ## Repository Structure
-* `Files/` — Contains the Flask web application (`app.py`), frontend (`templates/`), trained models, tokenizer, and vectorizer files.
-* `README.md` — Project documentation and visual results.
+- `Files/` — Contains the Flask web application (`app.py`), frontend (`templates/`), trained models, tokenizer, and vectorizer files.
+- `README.md` — Project documentation and visual results.
 
 ## How to Run Locally
 1. Clone this repository or download the `Files/` folder.
